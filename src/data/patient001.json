@@ -1,0 +1,4102 @@
+[
+  {
+    "timestamp": "2026-07-03T10:00:00Z",
+    "status": "normal",
+    "vitals": {
+      "heartRate": 67,
+      "spo2": 97,
+      "temperature": 36.9,
+      "respirationRate": 18,
+      "bloodPressure": {
+        "systolic": 111,
+        "diastolic": 76
+      }
+    },
+    "ecg": {
+      "lead": "Lead II",
+      "samplingRate": 250,
+      "unit": "mV",
+      "samples": [
+        0.01,
+        0.0,
+        0.03,
+        0.04,
+        0.08,
+        0.17,
+        0.26,
+        0.54,
+        1.17,
+        0.64,
+        0.22,
+        0.05,
+        -0.05,
+        0.03,
+        0.04,
+        0.03,
+        0.1,
+        0.1,
+        0.08,
+        0.06
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-07-03T10:00:01Z",
+    "status": "normal",
+    "vitals": {
+      "heartRate": 77,
+      "spo2": 100,
+      "temperature": 36.6,
+      "respirationRate": 16,
+      "bloodPressure": {
+        "systolic": 123,
+        "diastolic": 70
+      }
+    },
+    "ecg": {
+      "lead": "Lead II",
+      "samplingRate": 250,
+      "unit": "mV",
+      "samples": [
+        0.02,
+        0.01,
+        0.03,
+        0.03,
+        0.08,
+        0.16,
+        0.27,
+        0.56,
+        1.19,
+        0.61,
+        0.22,
+        0.05,
+        -0.01,
+        0.01,
+        0.01,
+        0.04,
+        0.08,
+        0.1,
+        0.1,
+        0.05
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-07-03T10:00:02Z",
+    "status": "normal",
+    "vitals": {
+      "heartRate": 85,
+      "spo2": 98,
+      "temperature": 36.9,
+      "respirationRate": 12,
+      "bloodPressure": {
+        "systolic": 113,
+        "diastolic": 82
+      }
+    },
+    "ecg": {
+      "lead": "Lead II",
+      "samplingRate": 250,
+      "unit": "mV",
+      "samples": [
+        0.03,
+        0.03,
+        0.02,
+        0.06,
+        0.08,
+        0.14,
+        0.27,
+        0.56,
+        1.18,
+        0.6,
+        0.23,
+        0.08,
+        -0.02,
+        0.01,
+        0.04,
+        0.04,
+        0.07,
+        0.09,
+        0.08,
+        0.05
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-07-03T10:00:03Z",
+    "status": "normal",
+    "vitals": {
+      "heartRate": 82,
+      "spo2": 99,
+      "temperature": 36.7,
+      "respirationRate": 16,
+      "bloodPressure": {
+        "systolic": 124,
+        "diastolic": 73
+      }
+    },
+    "ecg": {
+      "lead": "Lead II",
+      "samplingRate": 250,
+      "unit": "mV",
+      "samples": [
+        -0.01,
+        0.0,
+        0.03,
+        0.04,
+        0.09,
+        0.15,
+        0.28,
+        0.55,
+        1.19,
+        0.62,
+        0.21,
+        0.08,
+        -0.02,
+        0.03,
+        0.04,
+        0.03,
+        0.08,
+        0.11,
+        0.07,
+        0.04
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-07-03T10:00:04Z",
+    "status": "normal",
+    "vitals": {
+      "heartRate": 83,
+      "spo2": 100,
+      "temperature": 36.7,
+      "respirationRate": 13,
+      "bloodPressure": {
+        "systolic": 111,
+        "diastolic": 74
+      }
+    },
+    "ecg": {
+      "lead": "Lead II",
+      "samplingRate": 250,
+      "unit": "mV",
+      "samples": [
+        0.02,
+        0.04,
+        0.03,
+        0.06,
+        0.09,
+        0.15,
+        0.27,
+        0.57,
+        1.18,
+        0.62,
+        0.22,
+        0.07,
+        -0.04,
+        0.02,
+        0.05,
+        0.05,
+        0.07,
+        0.11,
+        0.09,
+        0.06
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-07-03T10:00:05Z",
+    "status": "normal",
+    "vitals": {
+      "heartRate": 76,
+      "spo2": 100,
+      "temperature": 37.0,
+      "respirationRate": 17,
+      "bloodPressure": {
+        "systolic": 114,
+        "diastolic": 80
+      }
+    },
+    "ecg": {
+      "lead": "Lead II",
+      "samplingRate": 250,
+      "unit": "mV",
+      "samples": [
+        -0.0,
+        0.0,
+        0.03,
+        0.05,
+        0.07,
+        0.17,
+        0.27,
+        0.54,
+        1.2,
+        0.63,
+        0.24,
+        0.06,
+        -0.05,
+        -0.01,
+        0.01,
+        0.04,
+        0.09,
+        0.09,
+        0.09,
+        0.05
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-07-03T10:00:06Z",
+    "status": "normal",
+    "vitals": {
+      "heartRate": 65,
+      "spo2": 98,
+      "temperature": 36.5,
+      "respirationRate": 13,
+      "bloodPressure": {
+        "systolic": 123,
+        "diastolic": 78
+      }
+    },
+    "ecg": {
+      "lead": "Lead II",
+      "samplingRate": 250,
+      "unit": "mV",
+      "samples": [
+        0.03,
+        0.04,
+        0.04,
+        0.04,
+        0.09,
+        0.14,
+        0.26,
+        0.54,
+        1.17,
+        0.64,
+        0.24,
+        0.06,
+        -0.01,
+        0.02,
+        0.05,
+        0.06,
+        0.07,
+        0.08,
+        0.06,
+        0.04
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-07-03T10:00:07Z",
+    "status": "normal",
+    "vitals": {
+      "heartRate": 77,
+      "spo2": 99,
+      "temperature": 36.5,
+      "respirationRate": 14,
+      "bloodPressure": {
+        "systolic": 121,
+        "diastolic": 78
+      }
+    },
+    "ecg": {
+      "lead": "Lead II",
+      "samplingRate": 250,
+      "unit": "mV",
+      "samples": [
+        0.0,
+        0.02,
+        0.03,
+        0.06,
+        0.08,
+        0.15,
+        0.27,
+        0.53,
+        1.19,
+        0.63,
+        0.21,
+        0.06,
+        -0.04,
+        0.03,
+        0.04,
+        0.07,
+        0.09,
+        0.1,
+        0.1,
+        0.05
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-07-03T10:00:08Z",
+    "status": "normal",
+    "vitals": {
+      "heartRate": 75,
+      "spo2": 97,
+      "temperature": 36.9,
+      "respirationRate": 14,
+      "bloodPressure": {
+        "systolic": 118,
+        "diastolic": 82
+      }
+    },
+    "ecg": {
+      "lead": "Lead II",
+      "samplingRate": 250,
+      "unit": "mV",
+      "samples": [
+        0.01,
+        0.03,
+        0.03,
+        0.03,
+        0.09,
+        0.15,
+        0.29,
+        0.53,
+        1.19,
+        0.63,
+        0.21,
+        0.07,
+        -0.04,
+        -0.01,
+        0.03,
+        0.03,
+        0.08,
+        0.09,
+        0.07,
+        0.03
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-07-03T10:00:09Z",
+    "status": "normal",
+    "vitals": {
+      "heartRate": 66,
+      "spo2": 98,
+      "temperature": 36.7,
+      "respirationRate": 16,
+      "bloodPressure": {
+        "systolic": 121,
+        "diastolic": 70
+      }
+    },
+    "ecg": {
+      "lead": "Lead II",
+      "samplingRate": 250,
+      "unit": "mV",
+      "samples": [
+        0.01,
+        0.01,
+        0.03,
+        0.06,
+        0.06,
+        0.13,
+        0.29,
+        0.55,
+        1.18,
+        0.6,
+        0.24,
+        0.04,
+        -0.02,
+        0.02,
+        0.03,
+        0.07,
+        0.09,
+        0.1,
+        0.08,
+        0.05
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-07-03T10:00:10Z",
+    "status": "normal",
+    "vitals": {
+      "heartRate": 78,
+      "spo2": 97,
+      "temperature": 36.4,
+      "respirationRate": 17,
+      "bloodPressure": {
+        "systolic": 122,
+        "diastolic": 80
+      }
+    },
+    "ecg": {
+      "lead": "Lead II",
+      "samplingRate": 250,
+      "unit": "mV",
+      "samples": [
+        0.02,
+        0.02,
+        0.04,
+        0.07,
+        0.09,
+        0.17,
+        0.26,
+        0.56,
+        1.2,
+        0.64,
+        0.2,
+        0.05,
+        -0.01,
+        0.01,
+        0.03,
+        0.03,
+        0.06,
+        0.09,
+        0.08,
+        0.04
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-07-03T10:00:11Z",
+    "status": "normal",
+    "vitals": {
+      "heartRate": 75,
+      "spo2": 98,
+      "temperature": 36.7,
+      "respirationRate": 18,
+      "bloodPressure": {
+        "systolic": 122,
+        "diastolic": 73
+      }
+    },
+    "ecg": {
+      "lead": "Lead II",
+      "samplingRate": 250,
+      "unit": "mV",
+      "samples": [
+        0.02,
+        0.03,
+        0.02,
+        0.06,
+        0.07,
+        0.14,
+        0.28,
+        0.56,
+        1.18,
+        0.62,
+        0.21,
+        0.04,
+        -0.01,
+        0.01,
+        0.03,
+        0.06,
+        0.07,
+        0.08,
+        0.09,
+        0.07
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-07-03T10:00:12Z",
+    "status": "normal",
+    "vitals": {
+      "heartRate": 75,
+      "spo2": 100,
+      "temperature": 36.8,
+      "respirationRate": 16,
+      "bloodPressure": {
+        "systolic": 110,
+        "diastolic": 72
+      }
+    },
+    "ecg": {
+      "lead": "Lead II",
+      "samplingRate": 250,
+      "unit": "mV",
+      "samples": [
+        0.02,
+        0.03,
+        0.04,
+        0.05,
+        0.09,
+        0.13,
+        0.3,
+        0.55,
+        1.18,
+        0.62,
+        0.21,
+        0.06,
+        -0.03,
+        -0.0,
+        0.03,
+        0.04,
+        0.08,
+        0.08,
+        0.09,
+        0.07
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-07-03T10:00:13Z",
+    "status": "normal",
+    "vitals": {
+      "heartRate": 78,
+      "spo2": 100,
+      "temperature": 36.8,
+      "respirationRate": 15,
+      "bloodPressure": {
+        "systolic": 122,
+        "diastolic": 81
+      }
+    },
+    "ecg": {
+      "lead": "Lead II",
+      "samplingRate": 250,
+      "unit": "mV",
+      "samples": [
+        0.02,
+        0.02,
+        0.02,
+        0.04,
+        0.1,
+        0.15,
+        0.27,
+        0.54,
+        1.16,
+        0.61,
+        0.23,
+        0.07,
+        -0.03,
+        0.03,
+        0.05,
+        0.07,
+        0.08,
+        0.12,
+        0.07,
+        0.05
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-07-03T10:00:14Z",
+    "status": "normal",
+    "vitals": {
+      "heartRate": 83,
+      "spo2": 98,
+      "temperature": 36.9,
+      "respirationRate": 12,
+      "bloodPressure": {
+        "systolic": 123,
+        "diastolic": 76
+      }
+    },
+    "ecg": {
+      "lead": "Lead II",
+      "samplingRate": 250,
+      "unit": "mV",
+      "samples": [
+        0.01,
+        0.02,
+        0.03,
+        0.07,
+        0.08,
+        0.13,
+        0.29,
+        0.56,
+        1.18,
+        0.63,
+        0.2,
+        0.08,
+        -0.02,
+        0.02,
+        0.02,
+        0.06,
+        0.07,
+        0.1,
+        0.08,
+        0.06
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-07-03T10:00:15Z",
+    "status": "normal",
+    "vitals": {
+      "heartRate": 67,
+      "spo2": 97,
+      "temperature": 36.9,
+      "respirationRate": 17,
+      "bloodPressure": {
+        "systolic": 118,
+        "diastolic": 78
+      }
+    },
+    "ecg": {
+      "lead": "Lead II",
+      "samplingRate": 250,
+      "unit": "mV",
+      "samples": [
+        0.03,
+        0.03,
+        0.04,
+        0.04,
+        0.09,
+        0.16,
+        0.26,
+        0.57,
+        1.17,
+        0.62,
+        0.21,
+        0.07,
+        -0.04,
+        0.02,
+        0.02,
+        0.04,
+        0.06,
+        0.09,
+        0.09,
+        0.05
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-07-03T10:00:16Z",
+    "status": "normal",
+    "vitals": {
+      "heartRate": 72,
+      "spo2": 100,
+      "temperature": 36.7,
+      "respirationRate": 16,
+      "bloodPressure": {
+        "systolic": 112,
+        "diastolic": 73
+      }
+    },
+    "ecg": {
+      "lead": "Lead II",
+      "samplingRate": 250,
+      "unit": "mV",
+      "samples": [
+        0.01,
+        0.02,
+        0.04,
+        0.06,
+        0.09,
+        0.17,
+        0.29,
+        0.54,
+        1.16,
+        0.62,
+        0.23,
+        0.06,
+        -0.04,
+        0.0,
+        0.03,
+        0.05,
+        0.07,
+        0.08,
+        0.07,
+        0.05
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-07-03T10:00:17Z",
+    "status": "normal",
+    "vitals": {
+      "heartRate": 84,
+      "spo2": 97,
+      "temperature": 37.0,
+      "respirationRate": 12,
+      "bloodPressure": {
+        "systolic": 123,
+        "diastolic": 82
+      }
+    },
+    "ecg": {
+      "lead": "Lead II",
+      "samplingRate": 250,
+      "unit": "mV",
+      "samples": [
+        0.03,
+        0.0,
+        0.01,
+        0.06,
+        0.07,
+        0.15,
+        0.3,
+        0.55,
+        1.17,
+        0.63,
+        0.2,
+        0.07,
+        -0.04,
+        0.01,
+        0.05,
+        0.07,
+        0.09,
+        0.1,
+        0.07,
+        0.05
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-07-03T10:00:18Z",
+    "status": "normal",
+    "vitals": {
+      "heartRate": 72,
+      "spo2": 100,
+      "temperature": 36.7,
+      "respirationRate": 17,
+      "bloodPressure": {
+        "systolic": 115,
+        "diastolic": 79
+      }
+    },
+    "ecg": {
+      "lead": "Lead II",
+      "samplingRate": 250,
+      "unit": "mV",
+      "samples": [
+        0.02,
+        0.02,
+        0.03,
+        0.04,
+        0.08,
+        0.16,
+        0.29,
+        0.53,
+        1.19,
+        0.6,
+        0.22,
+        0.08,
+        -0.04,
+        0.03,
+        0.04,
+        0.03,
+        0.09,
+        0.1,
+        0.09,
+        0.03
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-07-03T10:00:19Z",
+    "status": "normal",
+    "vitals": {
+      "heartRate": 85,
+      "spo2": 100,
+      "temperature": 36.7,
+      "respirationRate": 17,
+      "bloodPressure": {
+        "systolic": 115,
+        "diastolic": 80
+      }
+    },
+    "ecg": {
+      "lead": "Lead II",
+      "samplingRate": 250,
+      "unit": "mV",
+      "samples": [
+        -0.0,
+        0.02,
+        0.04,
+        0.05,
+        0.08,
+        0.16,
+        0.27,
+        0.55,
+        1.16,
+        0.62,
+        0.24,
+        0.06,
+        -0.05,
+        0.03,
+        0.05,
+        0.04,
+        0.06,
+        0.11,
+        0.08,
+        0.06
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-07-03T10:00:20Z",
+    "status": "normal",
+    "vitals": {
+      "heartRate": 73,
+      "spo2": 97,
+      "temperature": 36.4,
+      "respirationRate": 17,
+      "bloodPressure": {
+        "systolic": 110,
+        "diastolic": 72
+      }
+    },
+    "ecg": {
+      "lead": "Lead II",
+      "samplingRate": 250,
+      "unit": "mV",
+      "samples": [
+        0.01,
+        0.04,
+        0.02,
+        0.05,
+        0.07,
+        0.16,
+        0.27,
+        0.55,
+        1.19,
+        0.64,
+        0.21,
+        0.05,
+        -0.02,
+        0.02,
+        0.05,
+        0.07,
+        0.07,
+        0.09,
+        0.1,
+        0.04
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-07-03T10:00:21Z",
+    "status": "normal",
+    "vitals": {
+      "heartRate": 82,
+      "spo2": 98,
+      "temperature": 36.9,
+      "respirationRate": 12,
+      "bloodPressure": {
+        "systolic": 111,
+        "diastolic": 77
+      }
+    },
+    "ecg": {
+      "lead": "Lead II",
+      "samplingRate": 250,
+      "unit": "mV",
+      "samples": [
+        0.03,
+        0.03,
+        0.05,
+        0.07,
+        0.09,
+        0.14,
+        0.29,
+        0.55,
+        1.17,
+        0.62,
+        0.21,
+        0.07,
+        -0.02,
+        0.01,
+        0.04,
+        0.05,
+        0.09,
+        0.12,
+        0.06,
+        0.04
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-07-03T10:00:22Z",
+    "status": "normal",
+    "vitals": {
+      "heartRate": 78,
+      "spo2": 97,
+      "temperature": 36.6,
+      "respirationRate": 12,
+      "bloodPressure": {
+        "systolic": 112,
+        "diastolic": 76
+      }
+    },
+    "ecg": {
+      "lead": "Lead II",
+      "samplingRate": 250,
+      "unit": "mV",
+      "samples": [
+        0.02,
+        0.0,
+        0.02,
+        0.04,
+        0.09,
+        0.14,
+        0.27,
+        0.57,
+        1.18,
+        0.63,
+        0.23,
+        0.07,
+        -0.05,
+        0.01,
+        0.02,
+        0.04,
+        0.07,
+        0.1,
+        0.08,
+        0.06
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-07-03T10:00:23Z",
+    "status": "normal",
+    "vitals": {
+      "heartRate": 85,
+      "spo2": 100,
+      "temperature": 37.0,
+      "respirationRate": 17,
+      "bloodPressure": {
+        "systolic": 111,
+        "diastolic": 76
+      }
+    },
+    "ecg": {
+      "lead": "Lead II",
+      "samplingRate": 250,
+      "unit": "mV",
+      "samples": [
+        0.02,
+        0.03,
+        0.02,
+        0.04,
+        0.07,
+        0.14,
+        0.26,
+        0.56,
+        1.17,
+        0.61,
+        0.21,
+        0.07,
+        -0.03,
+        0.01,
+        0.04,
+        0.04,
+        0.1,
+        0.11,
+        0.09,
+        0.05
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-07-03T10:00:24Z",
+    "status": "normal",
+    "vitals": {
+      "heartRate": 69,
+      "spo2": 99,
+      "temperature": 36.6,
+      "respirationRate": 12,
+      "bloodPressure": {
+        "systolic": 118,
+        "diastolic": 74
+      }
+    },
+    "ecg": {
+      "lead": "Lead II",
+      "samplingRate": 250,
+      "unit": "mV",
+      "samples": [
+        0.0,
+        0.02,
+        0.04,
+        0.03,
+        0.07,
+        0.16,
+        0.29,
+        0.53,
+        1.18,
+        0.64,
+        0.24,
+        0.05,
+        -0.02,
+        0.01,
+        0.01,
+        0.03,
+        0.1,
+        0.09,
+        0.09,
+        0.07
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-07-03T10:00:25Z",
+    "status": "normal",
+    "vitals": {
+      "heartRate": 66,
+      "spo2": 100,
+      "temperature": 36.8,
+      "respirationRate": 17,
+      "bloodPressure": {
+        "systolic": 110,
+        "diastolic": 70
+      }
+    },
+    "ecg": {
+      "lead": "Lead II",
+      "samplingRate": 250,
+      "unit": "mV",
+      "samples": [
+        0.0,
+        0.04,
+        0.03,
+        0.05,
+        0.1,
+        0.17,
+        0.3,
+        0.57,
+        1.17,
+        0.62,
+        0.21,
+        0.07,
+        -0.02,
+        0.02,
+        0.03,
+        0.05,
+        0.09,
+        0.08,
+        0.08,
+        0.03
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-07-03T10:00:26Z",
+    "status": "normal",
+    "vitals": {
+      "heartRate": 66,
+      "spo2": 97,
+      "temperature": 36.7,
+      "respirationRate": 14,
+      "bloodPressure": {
+        "systolic": 111,
+        "diastolic": 70
+      }
+    },
+    "ecg": {
+      "lead": "Lead II",
+      "samplingRate": 250,
+      "unit": "mV",
+      "samples": [
+        0.02,
+        0.02,
+        0.01,
+        0.06,
+        0.07,
+        0.13,
+        0.27,
+        0.57,
+        1.17,
+        0.63,
+        0.22,
+        0.05,
+        -0.04,
+        0.01,
+        0.02,
+        0.05,
+        0.08,
+        0.1,
+        0.06,
+        0.05
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-07-03T10:00:27Z",
+    "status": "normal",
+    "vitals": {
+      "heartRate": 73,
+      "spo2": 100,
+      "temperature": 36.8,
+      "respirationRate": 12,
+      "bloodPressure": {
+        "systolic": 111,
+        "diastolic": 74
+      }
+    },
+    "ecg": {
+      "lead": "Lead II",
+      "samplingRate": 250,
+      "unit": "mV",
+      "samples": [
+        0.02,
+        0.03,
+        0.05,
+        0.05,
+        0.1,
+        0.13,
+        0.27,
+        0.54,
+        1.18,
+        0.61,
+        0.22,
+        0.05,
+        -0.04,
+        0.0,
+        0.02,
+        0.07,
+        0.07,
+        0.12,
+        0.08,
+        0.03
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-07-03T10:00:28Z",
+    "status": "normal",
+    "vitals": {
+      "heartRate": 83,
+      "spo2": 97,
+      "temperature": 36.8,
+      "respirationRate": 15,
+      "bloodPressure": {
+        "systolic": 117,
+        "diastolic": 77
+      }
+    },
+    "ecg": {
+      "lead": "Lead II",
+      "samplingRate": 250,
+      "unit": "mV",
+      "samples": [
+        0.03,
+        0.04,
+        0.04,
+        0.06,
+        0.09,
+        0.15,
+        0.29,
+        0.55,
+        1.16,
+        0.6,
+        0.23,
+        0.07,
+        -0.02,
+        0.02,
+        0.02,
+        0.06,
+        0.09,
+        0.1,
+        0.06,
+        0.06
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-07-03T10:00:29Z",
+    "status": "normal",
+    "vitals": {
+      "heartRate": 68,
+      "spo2": 99,
+      "temperature": 36.7,
+      "respirationRate": 14,
+      "bloodPressure": {
+        "systolic": 112,
+        "diastolic": 77
+      }
+    },
+    "ecg": {
+      "lead": "Lead II",
+      "samplingRate": 250,
+      "unit": "mV",
+      "samples": [
+        0.02,
+        0.01,
+        0.04,
+        0.04,
+        0.06,
+        0.16,
+        0.28,
+        0.56,
+        1.18,
+        0.6,
+        0.21,
+        0.04,
+        -0.02,
+        -0.0,
+        0.04,
+        0.06,
+        0.09,
+        0.12,
+        0.07,
+        0.05
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-07-03T10:00:30Z",
+    "status": "normal",
+    "vitals": {
+      "heartRate": 70,
+      "spo2": 100,
+      "temperature": 36.7,
+      "respirationRate": 17,
+      "bloodPressure": {
+        "systolic": 110,
+        "diastolic": 76
+      }
+    },
+    "ecg": {
+      "lead": "Lead II",
+      "samplingRate": 250,
+      "unit": "mV",
+      "samples": [
+        0.02,
+        0.04,
+        0.04,
+        0.04,
+        0.09,
+        0.14,
+        0.27,
+        0.55,
+        1.17,
+        0.63,
+        0.22,
+        0.07,
+        -0.05,
+        0.03,
+        0.04,
+        0.07,
+        0.07,
+        0.11,
+        0.06,
+        0.06
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-07-03T10:00:31Z",
+    "status": "normal",
+    "vitals": {
+      "heartRate": 73,
+      "spo2": 100,
+      "temperature": 36.5,
+      "respirationRate": 17,
+      "bloodPressure": {
+        "systolic": 120,
+        "diastolic": 72
+      }
+    },
+    "ecg": {
+      "lead": "Lead II",
+      "samplingRate": 250,
+      "unit": "mV",
+      "samples": [
+        -0.0,
+        0.03,
+        0.02,
+        0.05,
+        0.07,
+        0.13,
+        0.29,
+        0.57,
+        1.18,
+        0.6,
+        0.23,
+        0.06,
+        -0.03,
+        0.0,
+        0.03,
+        0.03,
+        0.1,
+        0.12,
+        0.1,
+        0.06
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-07-03T10:00:32Z",
+    "status": "normal",
+    "vitals": {
+      "heartRate": 74,
+      "spo2": 99,
+      "temperature": 36.6,
+      "respirationRate": 12,
+      "bloodPressure": {
+        "systolic": 110,
+        "diastolic": 78
+      }
+    },
+    "ecg": {
+      "lead": "Lead II",
+      "samplingRate": 250,
+      "unit": "mV",
+      "samples": [
+        0.02,
+        0.02,
+        0.03,
+        0.04,
+        0.07,
+        0.15,
+        0.29,
+        0.54,
+        1.16,
+        0.64,
+        0.21,
+        0.07,
+        -0.03,
+        0.01,
+        0.02,
+        0.05,
+        0.08,
+        0.08,
+        0.09,
+        0.06
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-07-03T10:00:33Z",
+    "status": "normal",
+    "vitals": {
+      "heartRate": 74,
+      "spo2": 99,
+      "temperature": 36.8,
+      "respirationRate": 13,
+      "bloodPressure": {
+        "systolic": 111,
+        "diastolic": 78
+      }
+    },
+    "ecg": {
+      "lead": "Lead II",
+      "samplingRate": 250,
+      "unit": "mV",
+      "samples": [
+        0.02,
+        0.02,
+        0.01,
+        0.06,
+        0.07,
+        0.16,
+        0.29,
+        0.56,
+        1.18,
+        0.62,
+        0.24,
+        0.07,
+        -0.04,
+        -0.01,
+        0.03,
+        0.04,
+        0.07,
+        0.09,
+        0.07,
+        0.07
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-07-03T10:00:34Z",
+    "status": "warning",
+    "vitals": {
+      "heartRate": 94,
+      "spo2": 95,
+      "temperature": 38.5,
+      "respirationRate": 22,
+      "bloodPressure": {
+        "systolic": 140,
+        "diastolic": 91
+      }
+    },
+    "ecg": {
+      "lead": "Lead II",
+      "samplingRate": 250,
+      "unit": "mV",
+      "samples": [
+        0.01,
+        0.03,
+        0.06,
+        0.07,
+        0.11,
+        0.16,
+        0.32,
+        0.61,
+        1.0,
+        0.48,
+        0.19,
+        0.06,
+        -0.04,
+        0.01,
+        0.04,
+        0.08,
+        0.1,
+        0.1,
+        0.08,
+        0.02
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-07-03T10:00:35Z",
+    "status": "warning",
+    "vitals": {
+      "heartRate": 105,
+      "spo2": 95,
+      "temperature": 37.6,
+      "respirationRate": 22,
+      "bloodPressure": {
+        "systolic": 147,
+        "diastolic": 93
+      }
+    },
+    "ecg": {
+      "lead": "Lead II",
+      "samplingRate": 250,
+      "unit": "mV",
+      "samples": [
+        0.03,
+        0.04,
+        0.06,
+        0.08,
+        0.12,
+        0.17,
+        0.31,
+        0.63,
+        1.01,
+        0.5,
+        0.2,
+        0.02,
+        -0.07,
+        -0.02,
+        0.03,
+        0.07,
+        0.08,
+        0.11,
+        0.09,
+        0.05
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-07-03T10:00:36Z",
+    "status": "warning",
+    "vitals": {
+      "heartRate": 100,
+      "spo2": 93,
+      "temperature": 37.7,
+      "respirationRate": 21,
+      "bloodPressure": {
+        "systolic": 141,
+        "diastolic": 93
+      }
+    },
+    "ecg": {
+      "lead": "Lead II",
+      "samplingRate": 250,
+      "unit": "mV",
+      "samples": [
+        0.03,
+        0.04,
+        0.04,
+        0.1,
+        0.12,
+        0.16,
+        0.32,
+        0.64,
+        0.99,
+        0.49,
+        0.2,
+        0.03,
+        -0.07,
+        0.0,
+        0.03,
+        0.06,
+        0.09,
+        0.13,
+        0.06,
+        0.03
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-07-03T10:00:37Z",
+    "status": "warning",
+    "vitals": {
+      "heartRate": 109,
+      "spo2": 94,
+      "temperature": 37.7,
+      "respirationRate": 19,
+      "bloodPressure": {
+        "systolic": 134,
+        "diastolic": 89
+      }
+    },
+    "ecg": {
+      "lead": "Lead II",
+      "samplingRate": 250,
+      "unit": "mV",
+      "samples": [
+        -0.01,
+        0.05,
+        0.06,
+        0.06,
+        0.12,
+        0.17,
+        0.28,
+        0.64,
+        0.98,
+        0.48,
+        0.18,
+        0.02,
+        -0.03,
+        0.0,
+        0.03,
+        0.06,
+        0.1,
+        0.12,
+        0.06,
+        0.03
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-07-03T10:00:38Z",
+    "status": "warning",
+    "vitals": {
+      "heartRate": 101,
+      "spo2": 94,
+      "temperature": 37.6,
+      "respirationRate": 24,
+      "bloodPressure": {
+        "systolic": 134,
+        "diastolic": 85
+      }
+    },
+    "ecg": {
+      "lead": "Lead II",
+      "samplingRate": 250,
+      "unit": "mV",
+      "samples": [
+        0.01,
+        0.01,
+        0.07,
+        0.09,
+        0.13,
+        0.17,
+        0.31,
+        0.62,
+        1.0,
+        0.49,
+        0.19,
+        0.05,
+        -0.05,
+        0.01,
+        0.03,
+        0.06,
+        0.11,
+        0.13,
+        0.09,
+        0.05
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-07-03T10:00:39Z",
+    "status": "warning",
+    "vitals": {
+      "heartRate": 101,
+      "spo2": 93,
+      "temperature": 37.5,
+      "respirationRate": 24,
+      "bloodPressure": {
+        "systolic": 138,
+        "diastolic": 85
+      }
+    },
+    "ecg": {
+      "lead": "Lead II",
+      "samplingRate": 250,
+      "unit": "mV",
+      "samples": [
+        0.01,
+        0.02,
+        0.05,
+        0.08,
+        0.12,
+        0.16,
+        0.32,
+        0.61,
+        1.0,
+        0.5,
+        0.17,
+        0.04,
+        -0.05,
+        0.01,
+        0.04,
+        0.08,
+        0.09,
+        0.1,
+        0.08,
+        0.04
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-07-03T10:00:40Z",
+    "status": "warning",
+    "vitals": {
+      "heartRate": 99,
+      "spo2": 94,
+      "temperature": 38.5,
+      "respirationRate": 22,
+      "bloodPressure": {
+        "systolic": 132,
+        "diastolic": 88
+      }
+    },
+    "ecg": {
+      "lead": "Lead II",
+      "samplingRate": 250,
+      "unit": "mV",
+      "samples": [
+        0.01,
+        0.03,
+        0.06,
+        0.1,
+        0.11,
+        0.18,
+        0.29,
+        0.62,
+        1.01,
+        0.51,
+        0.2,
+        0.05,
+        -0.05,
+        -0.02,
+        0.03,
+        0.07,
+        0.09,
+        0.09,
+        0.06,
+        0.05
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-07-03T10:00:41Z",
+    "status": "warning",
+    "vitals": {
+      "heartRate": 109,
+      "spo2": 94,
+      "temperature": 37.8,
+      "respirationRate": 24,
+      "bloodPressure": {
+        "systolic": 143,
+        "diastolic": 87
+      }
+    },
+    "ecg": {
+      "lead": "Lead II",
+      "samplingRate": 250,
+      "unit": "mV",
+      "samples": [
+        0.02,
+        0.03,
+        0.05,
+        0.07,
+        0.1,
+        0.17,
+        0.29,
+        0.61,
+        1.01,
+        0.49,
+        0.17,
+        0.04,
+        -0.07,
+        -0.01,
+        0.02,
+        0.06,
+        0.11,
+        0.11,
+        0.06,
+        0.05
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-07-03T10:00:42Z",
+    "status": "warning",
+    "vitals": {
+      "heartRate": 104,
+      "spo2": 95,
+      "temperature": 38.5,
+      "respirationRate": 23,
+      "bloodPressure": {
+        "systolic": 137,
+        "diastolic": 92
+      }
+    },
+    "ecg": {
+      "lead": "Lead II",
+      "samplingRate": 250,
+      "unit": "mV",
+      "samples": [
+        -0.0,
+        0.04,
+        0.06,
+        0.07,
+        0.11,
+        0.19,
+        0.29,
+        0.62,
+        0.99,
+        0.48,
+        0.18,
+        0.03,
+        -0.07,
+        -0.0,
+        0.01,
+        0.07,
+        0.09,
+        0.11,
+        0.08,
+        0.03
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-07-03T10:00:43Z",
+    "status": "warning",
+    "vitals": {
+      "heartRate": 100,
+      "spo2": 96,
+      "temperature": 38.2,
+      "respirationRate": 24,
+      "bloodPressure": {
+        "systolic": 140,
+        "diastolic": 85
+      }
+    },
+    "ecg": {
+      "lead": "Lead II",
+      "samplingRate": 250,
+      "unit": "mV",
+      "samples": [
+        0.02,
+        0.05,
+        0.07,
+        0.08,
+        0.13,
+        0.18,
+        0.31,
+        0.62,
+        0.99,
+        0.52,
+        0.18,
+        0.03,
+        -0.04,
+        -0.01,
+        0.01,
+        0.07,
+        0.1,
+        0.11,
+        0.07,
+        0.03
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-07-03T10:00:44Z",
+    "status": "warning",
+    "vitals": {
+      "heartRate": 93,
+      "spo2": 94,
+      "temperature": 37.8,
+      "respirationRate": 24,
+      "bloodPressure": {
+        "systolic": 134,
+        "diastolic": 85
+      }
+    },
+    "ecg": {
+      "lead": "Lead II",
+      "samplingRate": 250,
+      "unit": "mV",
+      "samples": [
+        0.01,
+        0.03,
+        0.04,
+        0.1,
+        0.12,
+        0.17,
+        0.31,
+        0.63,
+        0.99,
+        0.51,
+        0.19,
+        0.04,
+        -0.07,
+        -0.01,
+        0.02,
+        0.05,
+        0.08,
+        0.12,
+        0.1,
+        0.06
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-07-03T10:00:45Z",
+    "status": "warning",
+    "vitals": {
+      "heartRate": 91,
+      "spo2": 92,
+      "temperature": 37.7,
+      "respirationRate": 23,
+      "bloodPressure": {
+        "systolic": 139,
+        "diastolic": 90
+      }
+    },
+    "ecg": {
+      "lead": "Lead II",
+      "samplingRate": 250,
+      "unit": "mV",
+      "samples": [
+        0.02,
+        0.03,
+        0.07,
+        0.08,
+        0.12,
+        0.19,
+        0.29,
+        0.62,
+        0.99,
+        0.5,
+        0.16,
+        0.03,
+        -0.05,
+        0.01,
+        0.03,
+        0.07,
+        0.1,
+        0.09,
+        0.07,
+        0.03
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-07-03T10:00:46Z",
+    "status": "warning",
+    "vitals": {
+      "heartRate": 104,
+      "spo2": 92,
+      "temperature": 37.7,
+      "respirationRate": 24,
+      "bloodPressure": {
+        "systolic": 146,
+        "diastolic": 85
+      }
+    },
+    "ecg": {
+      "lead": "Lead II",
+      "samplingRate": 250,
+      "unit": "mV",
+      "samples": [
+        0.0,
+        0.03,
+        0.05,
+        0.09,
+        0.13,
+        0.18,
+        0.31,
+        0.64,
+        1.0,
+        0.52,
+        0.17,
+        0.03,
+        -0.05,
+        0.0,
+        0.03,
+        0.04,
+        0.08,
+        0.13,
+        0.09,
+        0.06
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-07-03T10:00:47Z",
+    "status": "warning",
+    "vitals": {
+      "heartRate": 95,
+      "spo2": 92,
+      "temperature": 38.0,
+      "respirationRate": 19,
+      "bloodPressure": {
+        "systolic": 140,
+        "diastolic": 95
+      }
+    },
+    "ecg": {
+      "lead": "Lead II",
+      "samplingRate": 250,
+      "unit": "mV",
+      "samples": [
+        0.03,
+        0.04,
+        0.03,
+        0.07,
+        0.1,
+        0.18,
+        0.29,
+        0.64,
+        0.99,
+        0.49,
+        0.2,
+        0.06,
+        -0.04,
+        0.0,
+        0.03,
+        0.06,
+        0.07,
+        0.09,
+        0.07,
+        0.05
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-07-03T10:00:48Z",
+    "status": "warning",
+    "vitals": {
+      "heartRate": 97,
+      "spo2": 95,
+      "temperature": 38.1,
+      "respirationRate": 24,
+      "bloodPressure": {
+        "systolic": 141,
+        "diastolic": 87
+      }
+    },
+    "ecg": {
+      "lead": "Lead II",
+      "samplingRate": 250,
+      "unit": "mV",
+      "samples": [
+        -0.0,
+        0.03,
+        0.04,
+        0.1,
+        0.13,
+        0.18,
+        0.29,
+        0.6,
+        1.01,
+        0.52,
+        0.17,
+        0.04,
+        -0.04,
+        0.02,
+        0.04,
+        0.04,
+        0.09,
+        0.09,
+        0.1,
+        0.05
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-07-03T10:00:49Z",
+    "status": "warning",
+    "vitals": {
+      "heartRate": 95,
+      "spo2": 93,
+      "temperature": 37.9,
+      "respirationRate": 20,
+      "bloodPressure": {
+        "systolic": 142,
+        "diastolic": 91
+      }
+    },
+    "ecg": {
+      "lead": "Lead II",
+      "samplingRate": 250,
+      "unit": "mV",
+      "samples": [
+        0.02,
+        0.03,
+        0.06,
+        0.06,
+        0.11,
+        0.19,
+        0.31,
+        0.62,
+        1.01,
+        0.51,
+        0.17,
+        0.04,
+        -0.05,
+        -0.02,
+        0.03,
+        0.08,
+        0.09,
+        0.1,
+        0.07,
+        0.03
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-07-03T10:00:50Z",
+    "status": "warning",
+    "vitals": {
+      "heartRate": 92,
+      "spo2": 93,
+      "temperature": 38.5,
+      "respirationRate": 20,
+      "bloodPressure": {
+        "systolic": 136,
+        "diastolic": 95
+      }
+    },
+    "ecg": {
+      "lead": "Lead II",
+      "samplingRate": 250,
+      "unit": "mV",
+      "samples": [
+        0.01,
+        0.01,
+        0.03,
+        0.06,
+        0.13,
+        0.19,
+        0.31,
+        0.62,
+        0.99,
+        0.5,
+        0.16,
+        0.05,
+        -0.06,
+        -0.01,
+        0.03,
+        0.08,
+        0.09,
+        0.1,
+        0.08,
+        0.05
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-07-03T10:00:51Z",
+    "status": "warning",
+    "vitals": {
+      "heartRate": 102,
+      "spo2": 93,
+      "temperature": 37.4,
+      "respirationRate": 20,
+      "bloodPressure": {
+        "systolic": 143,
+        "diastolic": 89
+      }
+    },
+    "ecg": {
+      "lead": "Lead II",
+      "samplingRate": 250,
+      "unit": "mV",
+      "samples": [
+        -0.0,
+        0.04,
+        0.03,
+        0.07,
+        0.1,
+        0.17,
+        0.29,
+        0.63,
+        1.02,
+        0.5,
+        0.17,
+        0.04,
+        -0.04,
+        -0.0,
+        0.02,
+        0.06,
+        0.09,
+        0.1,
+        0.07,
+        0.03
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-07-03T10:00:52Z",
+    "status": "warning",
+    "vitals": {
+      "heartRate": 102,
+      "spo2": 92,
+      "temperature": 37.8,
+      "respirationRate": 24,
+      "bloodPressure": {
+        "systolic": 145,
+        "diastolic": 87
+      }
+    },
+    "ecg": {
+      "lead": "Lead II",
+      "samplingRate": 250,
+      "unit": "mV",
+      "samples": [
+        0.02,
+        0.03,
+        0.06,
+        0.06,
+        0.11,
+        0.19,
+        0.29,
+        0.63,
+        0.99,
+        0.49,
+        0.19,
+        0.04,
+        -0.05,
+        0.01,
+        0.03,
+        0.06,
+        0.1,
+        0.1,
+        0.06,
+        0.05
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-07-03T10:00:53Z",
+    "status": "warning",
+    "vitals": {
+      "heartRate": 108,
+      "spo2": 93,
+      "temperature": 38.2,
+      "respirationRate": 19,
+      "bloodPressure": {
+        "systolic": 149,
+        "diastolic": 86
+      }
+    },
+    "ecg": {
+      "lead": "Lead II",
+      "samplingRate": 250,
+      "unit": "mV",
+      "samples": [
+        0.01,
+        0.03,
+        0.03,
+        0.06,
+        0.11,
+        0.18,
+        0.28,
+        0.63,
+        1.01,
+        0.49,
+        0.19,
+        0.04,
+        -0.04,
+        0.0,
+        0.04,
+        0.07,
+        0.08,
+        0.1,
+        0.07,
+        0.03
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-07-03T10:00:54Z",
+    "status": "warning",
+    "vitals": {
+      "heartRate": 101,
+      "spo2": 93,
+      "temperature": 37.6,
+      "respirationRate": 21,
+      "bloodPressure": {
+        "systolic": 149,
+        "diastolic": 90
+      }
+    },
+    "ecg": {
+      "lead": "Lead II",
+      "samplingRate": 250,
+      "unit": "mV",
+      "samples": [
+        -0.0,
+        0.03,
+        0.06,
+        0.07,
+        0.13,
+        0.17,
+        0.31,
+        0.63,
+        1.01,
+        0.52,
+        0.18,
+        0.05,
+        -0.06,
+        0.0,
+        0.03,
+        0.07,
+        0.11,
+        0.13,
+        0.1,
+        0.05
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-07-03T10:00:55Z",
+    "status": "warning",
+    "vitals": {
+      "heartRate": 104,
+      "spo2": 95,
+      "temperature": 38.4,
+      "respirationRate": 19,
+      "bloodPressure": {
+        "systolic": 132,
+        "diastolic": 86
+      }
+    },
+    "ecg": {
+      "lead": "Lead II",
+      "samplingRate": 250,
+      "unit": "mV",
+      "samples": [
+        0.02,
+        0.03,
+        0.06,
+        0.1,
+        0.12,
+        0.19,
+        0.3,
+        0.63,
+        1.01,
+        0.49,
+        0.18,
+        0.04,
+        -0.05,
+        -0.02,
+        0.02,
+        0.05,
+        0.08,
+        0.09,
+        0.06,
+        0.03
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-07-03T10:00:56Z",
+    "status": "warning",
+    "vitals": {
+      "heartRate": 97,
+      "spo2": 94,
+      "temperature": 37.4,
+      "respirationRate": 20,
+      "bloodPressure": {
+        "systolic": 140,
+        "diastolic": 86
+      }
+    },
+    "ecg": {
+      "lead": "Lead II",
+      "samplingRate": 250,
+      "unit": "mV",
+      "samples": [
+        0.01,
+        0.01,
+        0.05,
+        0.08,
+        0.11,
+        0.19,
+        0.32,
+        0.64,
+        0.98,
+        0.5,
+        0.19,
+        0.06,
+        -0.06,
+        0.01,
+        0.03,
+        0.06,
+        0.1,
+        0.13,
+        0.07,
+        0.05
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-07-03T10:00:57Z",
+    "status": "warning",
+    "vitals": {
+      "heartRate": 94,
+      "spo2": 93,
+      "temperature": 37.4,
+      "respirationRate": 23,
+      "bloodPressure": {
+        "systolic": 144,
+        "diastolic": 90
+      }
+    },
+    "ecg": {
+      "lead": "Lead II",
+      "samplingRate": 250,
+      "unit": "mV",
+      "samples": [
+        0.02,
+        0.05,
+        0.04,
+        0.08,
+        0.12,
+        0.17,
+        0.3,
+        0.61,
+        1.02,
+        0.49,
+        0.2,
+        0.03,
+        -0.07,
+        -0.01,
+        0.02,
+        0.07,
+        0.09,
+        0.09,
+        0.09,
+        0.02
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-07-03T10:00:58Z",
+    "status": "warning",
+    "vitals": {
+      "heartRate": 94,
+      "spo2": 96,
+      "temperature": 38.3,
+      "respirationRate": 22,
+      "bloodPressure": {
+        "systolic": 142,
+        "diastolic": 85
+      }
+    },
+    "ecg": {
+      "lead": "Lead II",
+      "samplingRate": 250,
+      "unit": "mV",
+      "samples": [
+        0.0,
+        0.02,
+        0.05,
+        0.08,
+        0.13,
+        0.19,
+        0.3,
+        0.62,
+        0.99,
+        0.52,
+        0.17,
+        0.05,
+        -0.06,
+        0.01,
+        0.04,
+        0.05,
+        0.08,
+        0.13,
+        0.07,
+        0.03
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-07-03T10:00:59Z",
+    "status": "warning",
+    "vitals": {
+      "heartRate": 104,
+      "spo2": 95,
+      "temperature": 38.0,
+      "respirationRate": 21,
+      "bloodPressure": {
+        "systolic": 130,
+        "diastolic": 92
+      }
+    },
+    "ecg": {
+      "lead": "Lead II",
+      "samplingRate": 250,
+      "unit": "mV",
+      "samples": [
+        0.02,
+        0.03,
+        0.05,
+        0.08,
+        0.11,
+        0.16,
+        0.3,
+        0.62,
+        0.99,
+        0.51,
+        0.18,
+        0.04,
+        -0.03,
+        0.02,
+        0.03,
+        0.04,
+        0.07,
+        0.1,
+        0.07,
+        0.04
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-07-03T10:01:00Z",
+    "status": "warning",
+    "vitals": {
+      "heartRate": 90,
+      "spo2": 93,
+      "temperature": 37.7,
+      "respirationRate": 21,
+      "bloodPressure": {
+        "systolic": 146,
+        "diastolic": 95
+      }
+    },
+    "ecg": {
+      "lead": "Lead II",
+      "samplingRate": 250,
+      "unit": "mV",
+      "samples": [
+        0.01,
+        0.03,
+        0.04,
+        0.07,
+        0.12,
+        0.17,
+        0.31,
+        0.63,
+        1.01,
+        0.49,
+        0.17,
+        0.04,
+        -0.06,
+        -0.0,
+        0.04,
+        0.07,
+        0.09,
+        0.09,
+        0.06,
+        0.03
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-07-03T10:01:01Z",
+    "status": "warning",
+    "vitals": {
+      "heartRate": 106,
+      "spo2": 92,
+      "temperature": 38.1,
+      "respirationRate": 21,
+      "bloodPressure": {
+        "systolic": 135,
+        "diastolic": 87
+      }
+    },
+    "ecg": {
+      "lead": "Lead II",
+      "samplingRate": 250,
+      "unit": "mV",
+      "samples": [
+        0.02,
+        0.04,
+        0.03,
+        0.06,
+        0.13,
+        0.18,
+        0.28,
+        0.63,
+        1.01,
+        0.51,
+        0.19,
+        0.06,
+        -0.04,
+        0.02,
+        0.02,
+        0.05,
+        0.07,
+        0.12,
+        0.08,
+        0.04
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-07-03T10:01:02Z",
+    "status": "warning",
+    "vitals": {
+      "heartRate": 108,
+      "spo2": 95,
+      "temperature": 37.4,
+      "respirationRate": 22,
+      "bloodPressure": {
+        "systolic": 134,
+        "diastolic": 88
+      }
+    },
+    "ecg": {
+      "lead": "Lead II",
+      "samplingRate": 250,
+      "unit": "mV",
+      "samples": [
+        0.03,
+        0.02,
+        0.05,
+        0.09,
+        0.12,
+        0.17,
+        0.29,
+        0.62,
+        1.01,
+        0.51,
+        0.18,
+        0.03,
+        -0.06,
+        0.02,
+        0.03,
+        0.06,
+        0.07,
+        0.09,
+        0.09,
+        0.06
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-07-03T10:01:03Z",
+    "status": "warning",
+    "vitals": {
+      "heartRate": 106,
+      "spo2": 95,
+      "temperature": 38.1,
+      "respirationRate": 21,
+      "bloodPressure": {
+        "systolic": 144,
+        "diastolic": 94
+      }
+    },
+    "ecg": {
+      "lead": "Lead II",
+      "samplingRate": 250,
+      "unit": "mV",
+      "samples": [
+        0.02,
+        0.02,
+        0.06,
+        0.09,
+        0.11,
+        0.2,
+        0.3,
+        0.61,
+        0.98,
+        0.52,
+        0.18,
+        0.04,
+        -0.05,
+        -0.0,
+        0.03,
+        0.04,
+        0.11,
+        0.12,
+        0.08,
+        0.04
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-07-03T10:01:04Z",
+    "status": "warning",
+    "vitals": {
+      "heartRate": 104,
+      "spo2": 93,
+      "temperature": 37.4,
+      "respirationRate": 19,
+      "bloodPressure": {
+        "systolic": 136,
+        "diastolic": 93
+      }
+    },
+    "ecg": {
+      "lead": "Lead II",
+      "samplingRate": 250,
+      "unit": "mV",
+      "samples": [
+        -0.01,
+        0.04,
+        0.06,
+        0.1,
+        0.12,
+        0.18,
+        0.29,
+        0.6,
+        1.0,
+        0.5,
+        0.16,
+        0.05,
+        -0.07,
+        0.0,
+        0.01,
+        0.07,
+        0.1,
+        0.12,
+        0.07,
+        0.03
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-07-03T10:01:05Z",
+    "status": "warning",
+    "vitals": {
+      "heartRate": 97,
+      "spo2": 93,
+      "temperature": 37.8,
+      "respirationRate": 23,
+      "bloodPressure": {
+        "systolic": 131,
+        "diastolic": 93
+      }
+    },
+    "ecg": {
+      "lead": "Lead II",
+      "samplingRate": 250,
+      "unit": "mV",
+      "samples": [
+        0.03,
+        0.04,
+        0.03,
+        0.07,
+        0.12,
+        0.18,
+        0.31,
+        0.6,
+        1.01,
+        0.52,
+        0.18,
+        0.02,
+        -0.03,
+        -0.0,
+        0.02,
+        0.06,
+        0.09,
+        0.12,
+        0.09,
+        0.06
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-07-03T10:01:06Z",
+    "status": "warning",
+    "vitals": {
+      "heartRate": 101,
+      "spo2": 95,
+      "temperature": 38.1,
+      "respirationRate": 20,
+      "bloodPressure": {
+        "systolic": 143,
+        "diastolic": 93
+      }
+    },
+    "ecg": {
+      "lead": "Lead II",
+      "samplingRate": 250,
+      "unit": "mV",
+      "samples": [
+        0.02,
+        0.04,
+        0.07,
+        0.08,
+        0.12,
+        0.19,
+        0.28,
+        0.62,
+        1.01,
+        0.48,
+        0.18,
+        0.04,
+        -0.06,
+        0.02,
+        0.03,
+        0.06,
+        0.1,
+        0.13,
+        0.09,
+        0.04
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-07-03T10:01:07Z",
+    "status": "critical",
+    "vitals": {
+      "heartRate": 131,
+      "spo2": 83,
+      "temperature": 39.3,
+      "respirationRate": 33,
+      "bloodPressure": {
+        "systolic": 170,
+        "diastolic": 112
+      }
+    },
+    "ecg": {
+      "lead": "Lead II",
+      "samplingRate": 250,
+      "unit": "mV",
+      "samples": [
+        0.01,
+        0.01,
+        0.04,
+        0.04,
+        0.08,
+        0.13,
+        0.17,
+        0.34,
+        0.81,
+        1.23,
+        0.57,
+        0.14,
+        -0.04,
+        0.0,
+        0.05,
+        0.05,
+        0.09,
+        0.13,
+        0.08,
+        0.05
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-07-03T10:01:08Z",
+    "status": "critical",
+    "vitals": {
+      "heartRate": 128,
+      "spo2": 88,
+      "temperature": 39.5,
+      "respirationRate": 34,
+      "bloodPressure": {
+        "systolic": 181,
+        "diastolic": 114
+      }
+    },
+    "ecg": {
+      "lead": "Lead II",
+      "samplingRate": 250,
+      "unit": "mV",
+      "samples": [
+        0.01,
+        0.0,
+        0.04,
+        0.06,
+        0.08,
+        0.12,
+        0.2,
+        0.33,
+        0.83,
+        1.21,
+        0.59,
+        0.16,
+        -0.06,
+        0.01,
+        0.03,
+        0.04,
+        0.07,
+        0.11,
+        0.09,
+        0.07
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-07-03T10:01:09Z",
+    "status": "critical",
+    "vitals": {
+      "heartRate": 144,
+      "spo2": 80,
+      "temperature": 39.9,
+      "respirationRate": 36,
+      "bloodPressure": {
+        "systolic": 182,
+        "diastolic": 108
+      }
+    },
+    "ecg": {
+      "lead": "Lead II",
+      "samplingRate": 250,
+      "unit": "mV",
+      "samples": [
+        0.02,
+        0.01,
+        0.02,
+        0.06,
+        0.08,
+        0.13,
+        0.19,
+        0.35,
+        0.81,
+        1.21,
+        0.58,
+        0.13,
+        -0.07,
+        -0.01,
+        0.01,
+        0.03,
+        0.08,
+        0.11,
+        0.11,
+        0.07
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-07-03T10:01:10Z",
+    "status": "critical",
+    "vitals": {
+      "heartRate": 135,
+      "spo2": 90,
+      "temperature": 40.1,
+      "respirationRate": 28,
+      "bloodPressure": {
+        "systolic": 166,
+        "diastolic": 117
+      }
+    },
+    "ecg": {
+      "lead": "Lead II",
+      "samplingRate": 250,
+      "unit": "mV",
+      "samples": [
+        0.01,
+        0.02,
+        0.04,
+        0.06,
+        0.08,
+        0.13,
+        0.16,
+        0.37,
+        0.81,
+        1.2,
+        0.56,
+        0.12,
+        -0.05,
+        0.01,
+        0.04,
+        0.03,
+        0.06,
+        0.12,
+        0.09,
+        0.07
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-07-03T10:01:11Z",
+    "status": "critical",
+    "vitals": {
+      "heartRate": 123,
+      "spo2": 83,
+      "temperature": 39.6,
+      "respirationRate": 32,
+      "bloodPressure": {
+        "systolic": 189,
+        "diastolic": 118
+      }
+    },
+    "ecg": {
+      "lead": "Lead II",
+      "samplingRate": 250,
+      "unit": "mV",
+      "samples": [
+        0.0,
+        0.01,
+        0.03,
+        0.05,
+        0.08,
+        0.12,
+        0.19,
+        0.33,
+        0.82,
+        1.2,
+        0.59,
+        0.15,
+        -0.05,
+        0.01,
+        0.02,
+        0.07,
+        0.1,
+        0.09,
+        0.08,
+        0.07
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-07-03T10:01:12Z",
+    "status": "critical",
+    "vitals": {
+      "heartRate": 125,
+      "spo2": 83,
+      "temperature": 39.9,
+      "respirationRate": 28,
+      "bloodPressure": {
+        "systolic": 161,
+        "diastolic": 102
+      }
+    },
+    "ecg": {
+      "lead": "Lead II",
+      "samplingRate": 250,
+      "unit": "mV",
+      "samples": [
+        -0.01,
+        0.02,
+        0.01,
+        0.05,
+        0.07,
+        0.11,
+        0.18,
+        0.36,
+        0.8,
+        1.23,
+        0.57,
+        0.13,
+        -0.05,
+        -0.01,
+        0.02,
+        0.06,
+        0.08,
+        0.12,
+        0.1,
+        0.05
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-07-03T10:01:13Z",
+    "status": "critical",
+    "vitals": {
+      "heartRate": 135,
+      "spo2": 80,
+      "temperature": 39.7,
+      "respirationRate": 33,
+      "bloodPressure": {
+        "systolic": 181,
+        "diastolic": 116
+      }
+    },
+    "ecg": {
+      "lead": "Lead II",
+      "samplingRate": 250,
+      "unit": "mV",
+      "samples": [
+        -0.01,
+        0.0,
+        0.02,
+        0.04,
+        0.09,
+        0.11,
+        0.2,
+        0.33,
+        0.82,
+        1.19,
+        0.58,
+        0.13,
+        -0.08,
+        0.01,
+        0.03,
+        0.07,
+        0.09,
+        0.09,
+        0.09,
+        0.03
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-07-03T10:01:14Z",
+    "status": "critical",
+    "vitals": {
+      "heartRate": 126,
+      "spo2": 82,
+      "temperature": 38.8,
+      "respirationRate": 32,
+      "bloodPressure": {
+        "systolic": 181,
+        "diastolic": 111
+      }
+    },
+    "ecg": {
+      "lead": "Lead II",
+      "samplingRate": 250,
+      "unit": "mV",
+      "samples": [
+        -0.01,
+        0.0,
+        0.02,
+        0.07,
+        0.08,
+        0.11,
+        0.18,
+        0.34,
+        0.81,
+        1.19,
+        0.59,
+        0.15,
+        -0.05,
+        0.02,
+        0.03,
+        0.05,
+        0.07,
+        0.12,
+        0.09,
+        0.05
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-07-03T10:01:15Z",
+    "status": "critical",
+    "vitals": {
+      "heartRate": 150,
+      "spo2": 86,
+      "temperature": 39.9,
+      "respirationRate": 27,
+      "bloodPressure": {
+        "systolic": 171,
+        "diastolic": 102
+      }
+    },
+    "ecg": {
+      "lead": "Lead II",
+      "samplingRate": 250,
+      "unit": "mV",
+      "samples": [
+        -0.01,
+        0.03,
+        0.02,
+        0.04,
+        0.08,
+        0.11,
+        0.16,
+        0.35,
+        0.82,
+        1.19,
+        0.58,
+        0.14,
+        -0.05,
+        -0.01,
+        0.04,
+        0.06,
+        0.07,
+        0.1,
+        0.1,
+        0.03
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-07-03T10:01:16Z",
+    "status": "critical",
+    "vitals": {
+      "heartRate": 144,
+      "spo2": 85,
+      "temperature": 39.2,
+      "respirationRate": 28,
+      "bloodPressure": {
+        "systolic": 172,
+        "diastolic": 112
+      }
+    },
+    "ecg": {
+      "lead": "Lead II",
+      "samplingRate": 250,
+      "unit": "mV",
+      "samples": [
+        0.02,
+        0.01,
+        0.05,
+        0.06,
+        0.08,
+        0.12,
+        0.17,
+        0.36,
+        0.83,
+        1.21,
+        0.59,
+        0.15,
+        -0.05,
+        -0.0,
+        0.01,
+        0.04,
+        0.07,
+        0.1,
+        0.09,
+        0.03
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-07-03T10:01:17Z",
+    "status": "critical",
+    "vitals": {
+      "heartRate": 139,
+      "spo2": 91,
+      "temperature": 38.9,
+      "respirationRate": 28,
+      "bloodPressure": {
+        "systolic": 162,
+        "diastolic": 111
+      }
+    },
+    "ecg": {
+      "lead": "Lead II",
+      "samplingRate": 250,
+      "unit": "mV",
+      "samples": [
+        -0.0,
+        0.02,
+        0.02,
+        0.04,
+        0.09,
+        0.13,
+        0.17,
+        0.34,
+        0.81,
+        1.21,
+        0.57,
+        0.15,
+        -0.08,
+        0.0,
+        0.03,
+        0.05,
+        0.06,
+        0.12,
+        0.08,
+        0.04
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-07-03T10:01:18Z",
+    "status": "critical",
+    "vitals": {
+      "heartRate": 144,
+      "spo2": 87,
+      "temperature": 39.5,
+      "respirationRate": 26,
+      "bloodPressure": {
+        "systolic": 183,
+        "diastolic": 113
+      }
+    },
+    "ecg": {
+      "lead": "Lead II",
+      "samplingRate": 250,
+      "unit": "mV",
+      "samples": [
+        0.03,
+        0.01,
+        0.04,
+        0.04,
+        0.07,
+        0.14,
+        0.18,
+        0.37,
+        0.82,
+        1.22,
+        0.6,
+        0.15,
+        -0.08,
+        0.03,
+        0.03,
+        0.07,
+        0.09,
+        0.12,
+        0.09,
+        0.05
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-07-03T10:01:19Z",
+    "status": "critical",
+    "vitals": {
+      "heartRate": 139,
+      "spo2": 83,
+      "temperature": 39.8,
+      "respirationRate": 33,
+      "bloodPressure": {
+        "systolic": 166,
+        "diastolic": 114
+      }
+    },
+    "ecg": {
+      "lead": "Lead II",
+      "samplingRate": 250,
+      "unit": "mV",
+      "samples": [
+        0.02,
+        0.01,
+        0.02,
+        0.06,
+        0.07,
+        0.13,
+        0.16,
+        0.34,
+        0.81,
+        1.22,
+        0.6,
+        0.12,
+        -0.04,
+        0.0,
+        0.05,
+        0.04,
+        0.07,
+        0.11,
+        0.09,
+        0.05
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-07-03T10:01:20Z",
+    "status": "critical",
+    "vitals": {
+      "heartRate": 130,
+      "spo2": 84,
+      "temperature": 39.5,
+      "respirationRate": 28,
+      "bloodPressure": {
+        "systolic": 176,
+        "diastolic": 107
+      }
+    },
+    "ecg": {
+      "lead": "Lead II",
+      "samplingRate": 250,
+      "unit": "mV",
+      "samples": [
+        0.0,
+        0.01,
+        0.05,
+        0.04,
+        0.09,
+        0.11,
+        0.19,
+        0.36,
+        0.84,
+        1.2,
+        0.56,
+        0.13,
+        -0.08,
+        0.0,
+        0.04,
+        0.03,
+        0.08,
+        0.12,
+        0.11,
+        0.07
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-07-03T10:01:21Z",
+    "status": "critical",
+    "vitals": {
+      "heartRate": 124,
+      "spo2": 87,
+      "temperature": 38.9,
+      "respirationRate": 33,
+      "bloodPressure": {
+        "systolic": 166,
+        "diastolic": 110
+      }
+    },
+    "ecg": {
+      "lead": "Lead II",
+      "samplingRate": 250,
+      "unit": "mV",
+      "samples": [
+        -0.0,
+        0.01,
+        0.03,
+        0.07,
+        0.1,
+        0.12,
+        0.18,
+        0.34,
+        0.83,
+        1.21,
+        0.57,
+        0.16,
+        -0.04,
+        0.01,
+        0.03,
+        0.05,
+        0.08,
+        0.12,
+        0.08,
+        0.05
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-07-03T10:01:22Z",
+    "status": "critical",
+    "vitals": {
+      "heartRate": 149,
+      "spo2": 89,
+      "temperature": 40.2,
+      "respirationRate": 30,
+      "bloodPressure": {
+        "systolic": 163,
+        "diastolic": 109
+      }
+    },
+    "ecg": {
+      "lead": "Lead II",
+      "samplingRate": 250,
+      "unit": "mV",
+      "samples": [
+        -0.0,
+        0.03,
+        0.03,
+        0.06,
+        0.07,
+        0.13,
+        0.18,
+        0.35,
+        0.82,
+        1.21,
+        0.57,
+        0.14,
+        -0.04,
+        -0.01,
+        0.03,
+        0.03,
+        0.09,
+        0.11,
+        0.08,
+        0.04
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-07-03T10:01:23Z",
+    "status": "critical",
+    "vitals": {
+      "heartRate": 142,
+      "spo2": 81,
+      "temperature": 39.1,
+      "respirationRate": 30,
+      "bloodPressure": {
+        "systolic": 179,
+        "diastolic": 104
+      }
+    },
+    "ecg": {
+      "lead": "Lead II",
+      "samplingRate": 250,
+      "unit": "mV",
+      "samples": [
+        0.01,
+        0.01,
+        0.01,
+        0.05,
+        0.08,
+        0.14,
+        0.18,
+        0.35,
+        0.83,
+        1.21,
+        0.6,
+        0.16,
+        -0.07,
+        0.02,
+        0.04,
+        0.05,
+        0.08,
+        0.12,
+        0.07,
+        0.05
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-07-03T10:01:24Z",
+    "status": "critical",
+    "vitals": {
+      "heartRate": 137,
+      "spo2": 89,
+      "temperature": 39.8,
+      "respirationRate": 29,
+      "bloodPressure": {
+        "systolic": 180,
+        "diastolic": 103
+      }
+    },
+    "ecg": {
+      "lead": "Lead II",
+      "samplingRate": 250,
+      "unit": "mV",
+      "samples": [
+        0.01,
+        0.01,
+        0.04,
+        0.04,
+        0.08,
+        0.1,
+        0.18,
+        0.36,
+        0.8,
+        1.2,
+        0.59,
+        0.14,
+        -0.04,
+        0.02,
+        0.04,
+        0.05,
+        0.08,
+        0.09,
+        0.1,
+        0.06
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-07-03T10:01:25Z",
+    "status": "critical",
+    "vitals": {
+      "heartRate": 136,
+      "spo2": 84,
+      "temperature": 39.4,
+      "respirationRate": 26,
+      "bloodPressure": {
+        "systolic": 161,
+        "diastolic": 109
+      }
+    },
+    "ecg": {
+      "lead": "Lead II",
+      "samplingRate": 250,
+      "unit": "mV",
+      "samples": [
+        -0.01,
+        0.01,
+        0.02,
+        0.06,
+        0.07,
+        0.13,
+        0.18,
+        0.34,
+        0.83,
+        1.21,
+        0.6,
+        0.15,
+        -0.07,
+        0.02,
+        0.02,
+        0.05,
+        0.09,
+        0.09,
+        0.08,
+        0.05
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-07-03T10:01:26Z",
+    "status": "critical",
+    "vitals": {
+      "heartRate": 133,
+      "spo2": 87,
+      "temperature": 39.7,
+      "respirationRate": 27,
+      "bloodPressure": {
+        "systolic": 162,
+        "diastolic": 100
+      }
+    },
+    "ecg": {
+      "lead": "Lead II",
+      "samplingRate": 250,
+      "unit": "mV",
+      "samples": [
+        0.0,
+        0.01,
+        0.03,
+        0.04,
+        0.08,
+        0.11,
+        0.16,
+        0.37,
+        0.83,
+        1.22,
+        0.6,
+        0.13,
+        -0.06,
+        0.01,
+        0.02,
+        0.04,
+        0.09,
+        0.1,
+        0.1,
+        0.04
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-07-03T10:01:27Z",
+    "status": "critical",
+    "vitals": {
+      "heartRate": 136,
+      "spo2": 87,
+      "temperature": 40.1,
+      "respirationRate": 28,
+      "bloodPressure": {
+        "systolic": 185,
+        "diastolic": 115
+      }
+    },
+    "ecg": {
+      "lead": "Lead II",
+      "samplingRate": 250,
+      "unit": "mV",
+      "samples": [
+        -0.01,
+        0.0,
+        0.04,
+        0.06,
+        0.06,
+        0.12,
+        0.19,
+        0.37,
+        0.82,
+        1.21,
+        0.6,
+        0.13,
+        -0.07,
+        0.01,
+        0.05,
+        0.07,
+        0.07,
+        0.09,
+        0.11,
+        0.04
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-07-03T10:01:28Z",
+    "status": "critical",
+    "vitals": {
+      "heartRate": 122,
+      "spo2": 83,
+      "temperature": 39.5,
+      "respirationRate": 35,
+      "bloodPressure": {
+        "systolic": 187,
+        "diastolic": 106
+      }
+    },
+    "ecg": {
+      "lead": "Lead II",
+      "samplingRate": 250,
+      "unit": "mV",
+      "samples": [
+        0.02,
+        0.04,
+        0.03,
+        0.05,
+        0.08,
+        0.13,
+        0.17,
+        0.37,
+        0.83,
+        1.2,
+        0.57,
+        0.14,
+        -0.06,
+        0.02,
+        0.02,
+        0.05,
+        0.09,
+        0.12,
+        0.08,
+        0.06
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-07-03T10:01:29Z",
+    "status": "critical",
+    "vitals": {
+      "heartRate": 134,
+      "spo2": 91,
+      "temperature": 39.4,
+      "respirationRate": 33,
+      "bloodPressure": {
+        "systolic": 179,
+        "diastolic": 110
+      }
+    },
+    "ecg": {
+      "lead": "Lead II",
+      "samplingRate": 250,
+      "unit": "mV",
+      "samples": [
+        0.03,
+        0.01,
+        0.03,
+        0.04,
+        0.07,
+        0.12,
+        0.16,
+        0.36,
+        0.8,
+        1.19,
+        0.6,
+        0.15,
+        -0.06,
+        0.01,
+        0.03,
+        0.04,
+        0.09,
+        0.12,
+        0.09,
+        0.06
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-07-03T10:01:30Z",
+    "status": "critical",
+    "vitals": {
+      "heartRate": 129,
+      "spo2": 91,
+      "temperature": 39.4,
+      "respirationRate": 26,
+      "bloodPressure": {
+        "systolic": 177,
+        "diastolic": 107
+      }
+    },
+    "ecg": {
+      "lead": "Lead II",
+      "samplingRate": 250,
+      "unit": "mV",
+      "samples": [
+        0.01,
+        0.01,
+        0.05,
+        0.03,
+        0.06,
+        0.11,
+        0.17,
+        0.33,
+        0.83,
+        1.19,
+        0.59,
+        0.16,
+        -0.07,
+        0.01,
+        0.01,
+        0.04,
+        0.09,
+        0.11,
+        0.08,
+        0.06
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-07-03T10:01:31Z",
+    "status": "critical",
+    "vitals": {
+      "heartRate": 130,
+      "spo2": 80,
+      "temperature": 40.0,
+      "respirationRate": 27,
+      "bloodPressure": {
+        "systolic": 156,
+        "diastolic": 102
+      }
+    },
+    "ecg": {
+      "lead": "Lead II",
+      "samplingRate": 250,
+      "unit": "mV",
+      "samples": [
+        0.03,
+        0.01,
+        0.02,
+        0.04,
+        0.09,
+        0.14,
+        0.16,
+        0.34,
+        0.8,
+        1.22,
+        0.6,
+        0.15,
+        -0.05,
+        0.02,
+        0.02,
+        0.06,
+        0.09,
+        0.1,
+        0.11,
+        0.05
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-07-03T10:01:32Z",
+    "status": "critical",
+    "vitals": {
+      "heartRate": 127,
+      "spo2": 91,
+      "temperature": 39.3,
+      "respirationRate": 26,
+      "bloodPressure": {
+        "systolic": 170,
+        "diastolic": 115
+      }
+    },
+    "ecg": {
+      "lead": "Lead II",
+      "samplingRate": 250,
+      "unit": "mV",
+      "samples": [
+        0.02,
+        0.03,
+        0.04,
+        0.06,
+        0.08,
+        0.14,
+        0.17,
+        0.34,
+        0.84,
+        1.22,
+        0.58,
+        0.13,
+        -0.07,
+        0.02,
+        0.04,
+        0.06,
+        0.07,
+        0.11,
+        0.11,
+        0.06
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-07-03T10:01:33Z",
+    "status": "critical",
+    "vitals": {
+      "heartRate": 141,
+      "spo2": 91,
+      "temperature": 39.9,
+      "respirationRate": 33,
+      "bloodPressure": {
+        "systolic": 171,
+        "diastolic": 108
+      }
+    },
+    "ecg": {
+      "lead": "Lead II",
+      "samplingRate": 250,
+      "unit": "mV",
+      "samples": [
+        -0.01,
+        0.03,
+        0.03,
+        0.03,
+        0.07,
+        0.1,
+        0.17,
+        0.36,
+        0.81,
+        1.21,
+        0.6,
+        0.15,
+        -0.08,
+        0.02,
+        0.02,
+        0.06,
+        0.07,
+        0.13,
+        0.1,
+        0.03
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-07-03T10:01:34Z",
+    "status": "critical",
+    "vitals": {
+      "heartRate": 132,
+      "spo2": 90,
+      "temperature": 39.6,
+      "respirationRate": 29,
+      "bloodPressure": {
+        "systolic": 173,
+        "diastolic": 104
+      }
+    },
+    "ecg": {
+      "lead": "Lead II",
+      "samplingRate": 250,
+      "unit": "mV",
+      "samples": [
+        0.02,
+        0.03,
+        0.05,
+        0.06,
+        0.09,
+        0.12,
+        0.18,
+        0.36,
+        0.83,
+        1.22,
+        0.57,
+        0.16,
+        -0.07,
+        -0.01,
+        0.05,
+        0.05,
+        0.09,
+        0.12,
+        0.08,
+        0.03
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-07-03T10:01:35Z",
+    "status": "critical",
+    "vitals": {
+      "heartRate": 143,
+      "spo2": 81,
+      "temperature": 38.8,
+      "respirationRate": 34,
+      "bloodPressure": {
+        "systolic": 163,
+        "diastolic": 106
+      }
+    },
+    "ecg": {
+      "lead": "Lead II",
+      "samplingRate": 250,
+      "unit": "mV",
+      "samples": [
+        -0.0,
+        0.01,
+        0.02,
+        0.04,
+        0.07,
+        0.11,
+        0.19,
+        0.35,
+        0.8,
+        1.23,
+        0.6,
+        0.15,
+        -0.05,
+        0.0,
+        0.02,
+        0.04,
+        0.07,
+        0.1,
+        0.1,
+        0.05
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-07-03T10:01:36Z",
+    "status": "critical",
+    "vitals": {
+      "heartRate": 133,
+      "spo2": 81,
+      "temperature": 39.1,
+      "respirationRate": 36,
+      "bloodPressure": {
+        "systolic": 188,
+        "diastolic": 111
+      }
+    },
+    "ecg": {
+      "lead": "Lead II",
+      "samplingRate": 250,
+      "unit": "mV",
+      "samples": [
+        0.0,
+        0.03,
+        0.05,
+        0.05,
+        0.09,
+        0.12,
+        0.18,
+        0.33,
+        0.83,
+        1.19,
+        0.57,
+        0.15,
+        -0.06,
+        0.01,
+        0.04,
+        0.07,
+        0.09,
+        0.11,
+        0.1,
+        0.04
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-07-03T10:01:37Z",
+    "status": "critical",
+    "vitals": {
+      "heartRate": 130,
+      "spo2": 86,
+      "temperature": 40.0,
+      "respirationRate": 32,
+      "bloodPressure": {
+        "systolic": 173,
+        "diastolic": 103
+      }
+    },
+    "ecg": {
+      "lead": "Lead II",
+      "samplingRate": 250,
+      "unit": "mV",
+      "samples": [
+        0.03,
+        0.03,
+        0.03,
+        0.04,
+        0.07,
+        0.13,
+        0.19,
+        0.36,
+        0.81,
+        1.2,
+        0.59,
+        0.14,
+        -0.04,
+        -0.01,
+        0.05,
+        0.06,
+        0.09,
+        0.1,
+        0.1,
+        0.06
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-07-03T10:01:38Z",
+    "status": "critical",
+    "vitals": {
+      "heartRate": 121,
+      "spo2": 81,
+      "temperature": 40.2,
+      "respirationRate": 35,
+      "bloodPressure": {
+        "systolic": 169,
+        "diastolic": 108
+      }
+    },
+    "ecg": {
+      "lead": "Lead II",
+      "samplingRate": 250,
+      "unit": "mV",
+      "samples": [
+        0.02,
+        0.01,
+        0.03,
+        0.06,
+        0.08,
+        0.13,
+        0.18,
+        0.34,
+        0.84,
+        1.23,
+        0.59,
+        0.15,
+        -0.05,
+        -0.0,
+        0.01,
+        0.04,
+        0.07,
+        0.1,
+        0.07,
+        0.04
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-07-03T10:01:39Z",
+    "status": "critical",
+    "vitals": {
+      "heartRate": 134,
+      "spo2": 90,
+      "temperature": 40.2,
+      "respirationRate": 33,
+      "bloodPressure": {
+        "systolic": 170,
+        "diastolic": 117
+      }
+    },
+    "ecg": {
+      "lead": "Lead II",
+      "samplingRate": 250,
+      "unit": "mV",
+      "samples": [
+        0.02,
+        0.0,
+        0.03,
+        0.06,
+        0.09,
+        0.12,
+        0.17,
+        0.36,
+        0.81,
+        1.23,
+        0.56,
+        0.15,
+        -0.05,
+        0.0,
+        0.02,
+        0.03,
+        0.07,
+        0.11,
+        0.08,
+        0.05
+      ]
+    }
+  }
+]
