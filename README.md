@@ -10,7 +10,7 @@ Professional React Native application built with Expo SDK 57 and designed with h
 
 | Medications | Emergency Protocol | Physician |
 | :---: | :---: | :---: |
-| <img src="./assets/screenshots/medication.png" width="250" /> | <img src="./assets/screenshots/alert.png" width="250" /> | <img src="./assets/screenshots/physcian.png" width="250" /> |
+| <img src="./assets/screenshots/medications.png" width="250" /> | <img src="./assets/screenshots/alert.png" width="250" /> | <img src="./assets/screenshots/physcian.png" width="250" /> |
 
 ## 🚀 Features
 - **Real-time Vitals**: Live heart rate, SpO2, and Blood Pressure tracking.
