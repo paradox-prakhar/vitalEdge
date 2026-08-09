@@ -14,25 +14,27 @@ export const ECGGrid = ({ width, height }: ECGGridProps) => {
   const minorStep = 10;
   const majorStep = 50;
 
-  const minorPath = Skia.Path.Make();
+  const minorPathBuilder = Skia.PathBuilder.Make();
   for (let x = 0; x <= width; x += minorStep) {
-    minorPath.moveTo(x, 0);
-    minorPath.lineTo(x, height);
+    minorPathBuilder.moveTo(x, 0);
+    minorPathBuilder.lineTo(x, height);
   }
   for (let y = 0; y <= height; y += minorStep) {
-    minorPath.moveTo(0, y);
-    minorPath.lineTo(width, y);
+    minorPathBuilder.moveTo(0, y);
+    minorPathBuilder.lineTo(width, y);
   }
+  const minorPath = minorPathBuilder.build();
 
-  const majorPath = Skia.Path.Make();
+  const majorPathBuilder = Skia.PathBuilder.Make();
   for (let x = 0; x <= width; x += majorStep) {
-    majorPath.moveTo(x, 0);
-    majorPath.lineTo(x, height);
+    majorPathBuilder.moveTo(x, 0);
+    majorPathBuilder.lineTo(x, height);
   }
   for (let y = 0; y <= height; y += majorStep) {
-    majorPath.moveTo(0, y);
-    majorPath.lineTo(width, y);
+    majorPathBuilder.moveTo(0, y);
+    majorPathBuilder.lineTo(width, y);
   }
+  const majorPath = majorPathBuilder.build();
 
   return (
     <>

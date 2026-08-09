@@ -1,7 +1,6 @@
 export type RootStackParamList = {
   Onboarding: undefined;
-  Login: undefined;
-  Register: undefined;
+  BluetoothScan: undefined;
   BluetoothPermission: undefined;
   PairingSuccess: undefined;
   Dashboard: undefined;
@@ -12,4 +11,5 @@ export type RootStackParamList = {
   Alerts: undefined;
   HealthSights: undefined;
   Emergency: undefined;
+  Register: undefined; // Keeping it for now as it wasn't requested to be removed
 };

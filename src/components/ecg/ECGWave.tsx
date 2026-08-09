@@ -16,18 +16,18 @@ export const ECGWave = ({ buffer, width, height }: ECGWaveProps) => {
   const scaleY = 60; // Voltage to Pixel scaling
 
   const path = useMemo(() => {
-    const skPath = Skia.Path.Make();
-    if (buffer.length === 0) return skPath;
+    const skPathBuilder = Skia.PathBuilder.Make();
+    if (buffer.length === 0) return skPathBuilder.build();
 
     const stepX = width / (buffer.length - 1);
 
-    skPath.moveTo(0, centerY - (buffer[0] || 0) * scaleY);
+    skPathBuilder.moveTo(0, centerY - (buffer[0] || 0) * scaleY);
 
     for (let i = 1; i < buffer.length; i++) {
-      skPath.lineTo(i * stepX, centerY - (buffer[i] || 0) * scaleY);
+      skPathBuilder.lineTo(i * stepX, centerY - (buffer[i] || 0) * scaleY);
     }
 
-    return skPath;
+    return skPathBuilder.build();
   }, [buffer, width, centerY]);
 
   return (

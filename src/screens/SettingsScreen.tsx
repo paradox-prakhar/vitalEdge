@@ -15,12 +15,13 @@ import {
   User,
   Database,
   Lock,
-  Bluetooth
+  Bluetooth,
+  Cpu
 } from 'lucide-react-native';
 import { useAuthStore } from '../store/useAuthStore';
-import { Colors } from '../theme/colors';
-
-const C = Colors.light;
+import { useHealthStore } from '../store/healthStore';
+import { bleService } from '../services/BLEService';
+import { healthDataService } from '../services/HealthDataService';
 
 function SettingItem({
   icon: Icon,
@@ -31,16 +32,7 @@ function SettingItem({
   destructive,
   hasSwitch,
   switchValue
-}: {
-  icon: any,
-  label: string,
-  value?: string,
-  onPress?: () => void,
-  isLast?: boolean,
-  destructive?: boolean,
-  hasSwitch?: boolean,
-  switchValue?: boolean
-}) {
+}: any) {
   return (
     <TouchableOpacity
       className={`flex-row items-center py-4 ${!isLast ? 'border-b border-gray-100' : ''}`}
@@ -58,138 +50,78 @@ function SettingItem({
           value={switchValue}
           trackColor={{ false: '#e2e8f0', true: '#0058be' }}
           ios_backgroundColor="#e2e8f0"
-          style={{ transform: [{ scale: Platform.OS === 'ios' ? 0.8 : 1 }] }}
         />
       ) : (
         <View className="flex-row items-center">
-          {value && (
-            <Text className="text-sm text-gray-400 mr-2 font-bold uppercase">{value}</Text>
-          )}
-          {!destructive && (
-            <ChevronRight size={18} color="#d1d5db" />
-          )}
+          {value && <Text className="text-sm text-gray-400 mr-2 font-bold uppercase">{value}</Text>}
+          {!destructive && <ChevronRight size={18} color="#d1d5db" />}
         </View>
       )}
     </TouchableOpacity>
   );
 }
 
-function SectionHeader({ title }: { title: string }) {
-  return (
-    <Text className="text-[10px] font-black text-primary uppercase tracking-[3px] mt-10 mb-4 px-2">
-      {title}
-    </Text>
-  );
-}
-
 export default function SettingsScreen() {
-  const navigation = useNavigation();
+  const navigation = useNavigation<any>();
   const { logout, user } = useAuthStore();
+  const isMonitoring = useHealthStore((state: any) => state.isMonitoringActive);
+
+  const handleDeviceSwitch = async () => {
+    // Disconnect any existing BLE or stop simulation
+    await bleService.disconnect();
+    healthDataService.stop();
+    navigation.navigate('BluetoothScan');
+  };
 
   return (
     <SafeAreaView className="flex-1 bg-surface" edges={['top', 'left', 'right']}>
       <StatusBar barStyle="dark-content" />
 
-      {/* Header */}
       <View className="flex-row items-center px-6 py-4 bg-white border-b border-gray-100">
-        <TouchableOpacity
-          onPress={() => navigation.goBack()}
-          className="w-10 h-10 bg-gray-50 rounded-full items-center justify-center border border-gray-100"
-        >
+        <TouchableOpacity onPress={() => navigation.goBack()} className="w-10 h-10 bg-gray-50 rounded-full items-center justify-center border border-gray-100">
           <ChevronLeft size={24} color="#1f2937" />
         </TouchableOpacity>
         <Text className="text-lg font-bold text-gray-900 ml-4">System Configuration</Text>
       </View>
 
-      <ScrollView
-        className="flex-1 px-4"
-        contentContainerStyle={{ paddingBottom: 140 }}
-        showsVerticalScrollIndicator={false}
-      >
-        <SectionHeader title="Patient Account" />
-        <View className="bg-white rounded-[32px] px-6 border border-gray-100 shadow-sm">
-          <SettingItem
-            icon={User}
-            label="Profile Details"
-            value={user?.bloodType}
-            onPress={() => (navigation as any).navigate('Profile')}
-          />
-          <SettingItem
-            icon={Bell}
-            label="Vital Notifications"
-            hasSwitch
-            switchValue={true}
-          />
-          <SettingItem
-            icon={Lock}
-            label="Biometric Security"
-            isLast
-            hasSwitch
-            switchValue={true}
-          />
-        </View>
+      <ScrollView className="flex-1 px-4" contentContainerStyle={{ paddingBottom: 140 }}>
 
-        <SectionHeader title="Connectivity" />
+        <Text className="text-[10px] font-black text-primary uppercase tracking-[3px] mt-10 mb-4 px-2">Hardware Connectivity</Text>
         <View className="bg-white rounded-[32px] px-6 border border-gray-100 shadow-sm">
           <SettingItem
             icon={Bluetooth}
-            label="Sensor Management"
-            value="Active"
-            onPress={() => {}}
+            label="Connect Clinical Sensor"
+            value={isMonitoring ? "Connected" : "Disconnected"}
+            onPress={handleDeviceSwitch}
           />
           <SettingItem
-            icon={Database}
-            label="Data Synchronization"
-            value="Synced"
+            icon={Cpu}
+            label="Raspberry Pi Settings"
             isLast
             onPress={() => {}}
           />
         </View>
 
-        <SectionHeader title="Preferences" />
+        <Text className="text-[10px] font-black text-primary uppercase tracking-[3px] mt-10 mb-4 px-2">Patient Account</Text>
         <View className="bg-white rounded-[32px] px-6 border border-gray-100 shadow-sm">
-          <SettingItem
-            icon={Moon}
-            label="Interface Theme"
-            value="System"
-            onPress={() => {}}
-          />
-          <SettingItem
-            icon={Smartphone}
-            label="Haptic Feedback"
-            isLast
-            hasSwitch
-            switchValue={true}
-          />
+          <SettingItem icon={User} label="Profile Details" value={user?.bloodType} onPress={() => navigation.navigate('Profile')} />
+          <SettingItem icon={Bell} label="Vital Notifications" hasSwitch switchValue={true} />
+          <SettingItem icon={Lock} label="Biometric Security" isLast hasSwitch switchValue={true} />
         </View>
 
-        <SectionHeader title="System & Support" />
+        <Text className="text-[10px] font-black text-primary uppercase tracking-[3px] mt-10 mb-4 px-2">System & Support</Text>
         <View className="bg-white rounded-[32px] px-6 border border-gray-100 shadow-sm">
-          <SettingItem
-            icon={CircleHelp}
-            label="Help Center"
-            onPress={() => {}}
-          />
-          <SettingItem
-            icon={Info}
-            label="Platform Version"
-            value="v2.4.0"
-            isLast
-            onPress={() => {}}
-          />
+          <SettingItem icon={CircleHelp} label="Help Center" onPress={() => {}} />
+          <SettingItem icon={Info} label="Platform Version" value="v2.4.1" isLast onPress={() => {}} />
         </View>
 
-        <View className="mt-10">
-          <View className="bg-white rounded-[32px] px-6 border border-red-50 shadow-sm">
-            <SettingItem
-              icon={LogOut}
-              label="Sign Out Platform"
-              destructive
-              isLast
-              onPress={() => logout()}
-            />
-          </View>
-        </View>
+        <TouchableOpacity
+          onPress={() => logout()}
+          className="mt-10 bg-white rounded-[32px] px-6 border border-red-50 shadow-sm py-4 flex-row items-center justify-center"
+        >
+          <LogOut size={20} color="#ef4444" />
+          <Text className="text-red-600 font-bold ml-3 uppercase tracking-widest text-xs">Sign Out Platform</Text>
+        </TouchableOpacity>
       </ScrollView>
     </SafeAreaView>
   );
