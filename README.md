@@ -4,13 +4,13 @@ Professional React Native application built with Expo SDK 57 and designed with h
 
 ## 📱 Application Gallery
 
-|                                  Dashboard                                   |                                   Onboarding                                   |
-|:----------------------------------------------------------------------------:|:------------------------------------------------------------------------------:|
-| <img src="![dashboard.png](assets/screenshots/dashboard.png)" width="300" /> | <img src="![onboarding.png](assets/screenshots/onboarding.png)" width="300" /> |
+| Dashboard | Onboarding | Profile |
+| :---: | :---: | :---: |
+| <img src="./assets/screenshots/dashboard.png" width="250" /> | <img src="./assets/screenshots/onboarding.png" width="250" /> | <img src="./assets/screenshots/profile.png" width="250" /> |
 
 | Medications | Emergency Protocol | Physician |
 | :---: | :---: | :---: |
-| <img src="./assets/screenshots/medications.png" width="200" /> | <img src="./assets/screenshots/emergency.png" width="200" /> | <img src="./assets/screenshots/physician.png" width="200" /> |
+| <img src="./assets/screenshots/medication.png" width="250" /> | <img src="./assets/screenshots/alert.png" width="250" /> | <img src="./assets/screenshots/physcian.png" width="250" /> |
 
 ## 🚀 Features
 - **Real-time Vitals**: Live heart rate, SpO2, and Blood Pressure tracking.
