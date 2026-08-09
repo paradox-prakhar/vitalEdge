@@ -4,9 +4,9 @@ Professional React Native application built with Expo SDK 57 and designed with h
 
 ## 📱 Application Gallery
 
-| Dashboard | Onboarding |
-| :---: | :---: |
-| <img src="./assets/screenshots/dashboard.png" width="300" /> | <img src="./assets/screenshots/onboarding.png" width="300" /> |
+|                                  Dashboard                                   |                                   Onboarding                                   |
+|:----------------------------------------------------------------------------:|:------------------------------------------------------------------------------:|
+| <img src="![dashboard.png](assets/screenshots/dashboard.png)" width="300" /> | <img src="![onboarding.png](assets/screenshots/onboarding.png)" width="300" /> |
 
 | Medications | Emergency Protocol | Physician |
 | :---: | :---: | :---: |

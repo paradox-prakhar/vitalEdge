@@ -16,7 +16,7 @@ export default function Emergency() {
   const navigation = useNavigation();
 
   const handleEmergencyCall = () => {
-    Linking.openURL('tel:911');
+    Linking.openURL('tel:100');
   };
 
   return (
@@ -54,7 +54,7 @@ export default function Emergency() {
           activeOpacity={0.8}
         >
           <Phone size={32} color="white" fill="white" />
-          <Text className="text-white font-black text-2xl ml-4 uppercase tracking-widest">Call 911 Now</Text>
+          <Text className="text-white font-black text-2xl ml-4 uppercase tracking-widest">Call 100 Now</Text>
         </TouchableOpacity>
 
         {/* Emergency Contacts */}
